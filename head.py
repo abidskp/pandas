@@ -1,0 +1,11 @@
+import pandas as pd
+df = pd.read_csv("E:\Abid\Pandas\dataset\Teanhealth.csv",na_values=[""," ","NA"])
+print(df.shape)
+print(df.describe)
+print(df.head())
+print(df.tail())
+print(df.info())
+print(df.head())
+df.columns = df.columns.str.strip()
+print(df.columns)
+print(df.isnull().sum())
